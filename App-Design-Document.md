@@ -51,7 +51,7 @@ List screen for suggestions
   * [list all views you will need]
 * View Controllers
   * MapViewController
-SuggestionsTableViewController 
+  * SuggestionsTableViewController 
 * Other Classes
   * TableViewCellClass 
 
