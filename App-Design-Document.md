@@ -42,7 +42,7 @@ As a power user, I want to be able to have an app that decides where I should go
 List screen for suggestions
 
 #### External services
-* Mapbox Api and Foursquare Api. 
+* Mapbox Api, Foursquare Api, and Google Maps for navigation. 
 
 #### Views, View Controllers, and other Classes
 * Views
