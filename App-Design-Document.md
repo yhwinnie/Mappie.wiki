@@ -20,18 +20,16 @@
 ### App Design
 
 #### Objective
-A plan ahead app to make road trip easier.
+An app that generates a random place/restaurant to go to near the location the user provided or near the user's current location. User can also send this randomly generated place/restaurant to their friends to confirm. 
 
 #### Audience
-People who travel long distance and people who go on a road trip often.
+People who often try to decide what to eat and what to do with a group of friends or by themselves. 
 
 #### Experience
-Jason is going to drive from Los Angeles to San Francisco today. He plans to take breaks in between. He opens the Mappie app and starts to type in his destination address. After he taps the button "Go", a small pop-up screen comes out with suggestions for food places, gas stations, as well as some very scenic places along the road. All the suggestions give the estimated arrival time and the miles he has to drive. Looking through the lists of suggestions, he has decided to pick one of the food places to stop at. Mappie then plans the entire route for Jason. Jason starts driving and does not have to look for exits and does not have to cut lanes last minute.
 
-As a normal user, I want to be able to drive long distance but have plans to stop for breaks. I do not want to find an exit while driving and make a last minute cut.
+As a normal user, I want to have an app that decides where I should go for food if I am being indecisive. 
 
-As a power user, I want to be able to visit some other places while I drive such a long distance. I want to be able to plan ahead for places that I want to go without deciding while I am on the road.
-
+As a power user, I want to be able to have an app that decides where I should go for fun or for food if I am by myself or with my group of friends. 
 
 [Back to top ^](#)
 
@@ -44,7 +42,7 @@ As a power user, I want to be able to visit some other places while I drive such
 List screen for suggestions
 
 #### External services
-* Google Map API
+* Mapbox Api and Foursquare Api. 
 
 #### Views, View Controllers, and other Classes
 * Views
