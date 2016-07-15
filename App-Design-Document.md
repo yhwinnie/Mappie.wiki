@@ -39,7 +39,10 @@ As a power user, I want to be able to have an app that decides where I should go
 
 #### Screens
 * Map screen
-List screen for suggestions
+* Filter search pop-up screen
+* Randoms selected pop-up screen
+* List screen for restaurants/places the user has been to 
+
 
 #### External services
 * Mapbox Api, Foursquare Api, and Google Maps for navigation. 
@@ -65,14 +68,14 @@ List screen for suggestions
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* Finish low-fidelity and high-fidelity prototypes. Worked on some functionalities. 
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Finish autocomplete search, random selected restaurant/place based on current location/location users provide, and front-end. 
 
 #### Week 3
-* [goals for the week]
+* Finish user sending request to other users. Facebook login, facebook friends. Allow users to add each other as friends. 
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
